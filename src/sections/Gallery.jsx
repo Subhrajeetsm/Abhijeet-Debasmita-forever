@@ -12,7 +12,7 @@ function Gallery() {
     {
       title: "A Beautiful Beginning",
       image:
-        "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200",
+        "/images/beautiful-beginning.jpeg",
     },
     {
       title: "Traditions & Celebrations",
@@ -20,14 +20,14 @@ function Gallery() {
         "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1200",
     },
     {
-      title: "Moments of Happiness",
+      title: "A-Celebration-of-Families",
       image:
-        "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200",
+        "/images/A-Celebration-of-Families.jpeg",
     },
     {
       title: "Together Forever",
       image:
-        "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=1200",
+        "/images/Moments-of-Happiness.jpeg",
     },
   ];
 

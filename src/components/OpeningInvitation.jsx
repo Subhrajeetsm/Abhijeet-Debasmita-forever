@@ -115,9 +115,9 @@ function OpeningInvitation({ onOpen }) {
           </p>
 
           <h1 className="text-[#f5dfac] text-5xl sm:text-6xl md:text-7xl font-medium italic leading-[0.95] invitation-display animate-[fadeIn_1.2s_ease-out_both]">
-            Wedding
+            Ring 
             <br />
-            Celebration
+            Ceremony  
           </h1>
 
           {/* GOLD DIVIDER */}

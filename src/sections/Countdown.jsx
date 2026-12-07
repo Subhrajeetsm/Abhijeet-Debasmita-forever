@@ -138,7 +138,7 @@ function Countdown() {
           </p>
 
           <p className="text-[#e6c477] text-xs md:text-sm tracking-[3px] mt-3">
-            BHUBANESWAR, ODISHA
+            Lemon Tree Premier, Bhubaneswar
           </p>
         </div>
 

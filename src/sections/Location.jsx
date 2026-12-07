@@ -3,7 +3,7 @@ import { MapPin, Navigation } from "lucide-react";
 
 function Location() {
   const mapUrl =
-    "https://www.google.com/maps/search/?api=1&query=Bhubaneswar%2COdisha";
+    "https://www.google.com/maps/dir/?api=1&destination=20.3113904,85.8167374";
 
   return (
     <section
@@ -33,19 +33,19 @@ function Location() {
         <div className="inline-flex items-center justify-center gap-2 bg-[#390b19] text-[#f5dfac] rounded-full px-5 py-2 mb-7">
           <MapPin size={17} />
           <span className="text-sm tracking-wide">
-            Bhubaneswar, Odisha
+            Lemon Tree Premier, Bhubaneswar
           </span>
         </div>
 
         <div className="w-full max-w-5xl mx-auto overflow-hidden rounded-xl border-2 border-[#d8b56a] shadow-lg">
           <iframe
-            title="Bhubaneswar Map"
-            src="https://maps.google.com/maps?q=Bhubaneswar%2COdisha&z=12&output=embed"
+            title="Lemon Tree Premier, Bhubaneswar Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3230.1663865077912!2d85.8167374!3d20.3113904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190973c3e10c1d%3A0x6350897d11acfaed!2sLemon%20Tree%20Premier%2C%20Bhubaneswar!5e1!3m2!1sen!2sin!4v1796652223662!5m2!1sen!2sin"
             className="block w-full h-[260px] sm:h-[340px] md:h-[400px]"
             style={{ border: 0 }}
             loading="lazy"
             allowFullScreen
-            referrerPolicy="no-referrer-when-downgrade"
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
 

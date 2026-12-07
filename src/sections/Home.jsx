@@ -1,4 +1,3 @@
-
 import {
   Heart,
   MapPin,
@@ -119,7 +118,7 @@ function Home() {
                 className="text-[#e6c477] shrink-0"
                 size={19}
               />
-              <span>Bhubaneswar, Odisha</span>
+              <span>Lemon Tree Premier,Bhubaneswar</span>
             </div>
           </div>
 
@@ -175,9 +174,9 @@ function Home() {
             this celebration even more special.
           </p>
 
-          <p className="w-full text-center text-[#a47b32] mt-6 italic text-sm md:text-base invitation-display">
-            We look forward to celebrating with you!
-          </p>
+         <p className="w-full text-center text-[#a47b32] mt-6 italic invitation-display">
+  We look forward to celebrating with you!
+</p>
 
         </section>
       </ScrollReveal>

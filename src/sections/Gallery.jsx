@@ -25,7 +25,7 @@ function Gallery() {
         "/images/A-Celebration-of-Families.jpeg",
     },
     {
-      title: "Together Forever",
+      title: " Moments of Happiness",
       image:
         "/images/Moments-of-Happiness.jpeg",
     },
